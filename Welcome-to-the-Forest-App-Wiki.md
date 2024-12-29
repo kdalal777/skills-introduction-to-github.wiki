@@ -3,6 +3,8 @@ Welcome to the Forest App Wiki. It is your go-to guide for using the Forest App.
 
 It is an innovative tool to help you stay focused and boost productivity. 
 
+![Forest App in Google Play Store](https://github.com/kdalal777/Media/blob/main/Screenshot%202024-12-29%20173806.png)
+
 
 
 This wiki answers common questions, provides troubleshooting tips, and ensures you get the most out of the app.
