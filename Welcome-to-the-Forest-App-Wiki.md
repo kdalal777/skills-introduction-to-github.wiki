@@ -3,6 +3,8 @@ Welcome to the Forest App Wiki. It is your go-to guide for using the Forest App.
 
 It is an innovative tool to help you stay focused and boost productivity. 
 
+
+
 This wiki answers common questions, provides troubleshooting tips, and ensures you get the most out of the app.
 
 ### Table of Contents:
