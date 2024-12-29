@@ -30,7 +30,7 @@ Your tree will wither if you leave the app during your focus time.
 
 ## How to Install Forest:
 
-Download the app from the [App Store](https://github.com/kdalal777/skills-introduction-to-github/wiki/_new#) or [Google Play](https://play.google.com/store/apps/details?id=cc.forestapp&hl=en_IN&pli=1)
+Download the app from the [Google Play](https://play.google.com/store/apps/details?id=cc.forestapp&hl=en_IN&pli=1)
 
 
 Open the app and create an account or log in.
@@ -79,21 +79,21 @@ A: Yes, log in with your account on the new device, and your data will sync auto
 
 ## Troubleshooting
 
-Issue: My trees aren’t saving in my forest.
+* Issue: My trees aren’t saving in my forest.
 
-Solution: Ensure you’re logged into your account and connected to the internet.
+* Solution: Ensure you’re logged into your account and connected to the internet.
 
-Issue: The app crashes frequently.
+* Issue: The app crashes frequently.
 
-Solution: Update the app to the latest version. If the problem persists, clear the app cache.
+* Solution: Update the app to the latest version. If the problem persists, clear the app cache.
 
-Issue: I can’t purchase new trees in the shop.
+* Issue: I can’t purchase new trees in the shop.
 
-Solution: Verify your in-app purchase settings and ensure your payment method is active.
+* Solution: Verify your in-app purchase settings and ensure your payment method is active.
 
-Issue: Timer doesn’t work when switching apps.
+* Issue: Timer doesn’t work when switching apps.
 
-Solution: Enable "Stay Focused Mode" in the settings to prevent interruptions.
+* Solution: Enable "Stay Focused Mode" in the settings to prevent interruptions.
 
 ## Advanced Tips
 
